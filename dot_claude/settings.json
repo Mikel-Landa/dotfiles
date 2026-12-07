@@ -1,4 +1,7 @@
 {
+  "env": {
+    "CLAUDE_AUTOCOMPACT_PCT_OVERRIDE": "25"
+  },
   "attribution": {
     "commit": "",
     "pr": "",
@@ -20,13 +23,42 @@
     "mattpocock-skills@claude-plugins-official": true,
     "ponytail@ponytail": true,
     "rust-analyzer-lsp@claude-plugins-official": true,
-    "frontend-design@claude-plugins-official": true
+    "frontend-design@claude-plugins-official": true,
+    "tokeneconomizer@tokeneconomizer": true,
+    "beautiful-rust@beautiful-rust": true,
+    "typesafe@typesafe-ai": true,
+    "expo@claude-plugins-official": true,
+    "codex@openai-codex": true
   },
   "extraKnownMarketplaces": {
     "ponytail": {
       "source": {
         "source": "github",
         "repo": "DietrichGebert/ponytail"
+      }
+    },
+    "tokeneconomizer": {
+      "source": {
+        "source": "directory",
+        "path": "/home/mikel/personal/TokenEconomizer"
+      }
+    },
+    "beautiful-rust": {
+      "source": {
+        "source": "github",
+        "repo": "morganlinton/BeautifulRust"
+      }
+    },
+    "typesafe-ai": {
+      "source": {
+        "source": "github",
+        "repo": "typesafe-ai/skills"
+      }
+    },
+    "openai-codex": {
+      "source": {
+        "source": "github",
+        "repo": "openai/codex-plugin-cc"
       }
     }
   },
@@ -37,6 +69,9 @@
     },
     "claude-fable-5-1": {
       "effortLevel": "xhigh"
+    },
+    "claude-fable-5-2": {
+      "effortLevel": "high"
     }
   },
   "advisorModel": "fable",
@@ -55,6 +90,7 @@
     }
   },
   "tui": "fullscreen",
+  "skipDangerousModePermissionPrompt": true,
   "theme": "dark",
   "editorMode": "normal",
   "autoCompactEnabled": true,
