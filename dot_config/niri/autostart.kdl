@@ -11,3 +11,5 @@ spawn-at-startup "zen-browser"
 
 spawn-at-startup "kitty" "--class=kitty-term"
 
+// Remembers the keyboard layout per app (niri only does global or per window).
+spawn-at-startup "~/.config/niri/scripts/app-layout.py"
